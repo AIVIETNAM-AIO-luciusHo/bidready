@@ -1,0 +1,2 @@
+{"requirements":[{"req_id":"R1","item":"operating_table","attr":"table_width_with_rails","op":">=","val":560,"unit":"mm","req_page":12}],
+ "evidence":{"R1":[{"source":"catalogue","page":14,"text":"Width 550 mm +/-5","value":550,"unit":"mm","tol":5}]}}

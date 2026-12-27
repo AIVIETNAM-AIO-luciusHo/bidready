@@ -3,10 +3,10 @@ name = "bidready"
 version = "0.1.0"
 description = "BidReady cross-checking engine: AI reads, fixed rules decide, a person approves"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["pdfplumber"]
 
 [project.optional-dependencies]
-dev = ["pytest"]
+dev = ["pytest", "reportlab"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
