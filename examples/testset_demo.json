@@ -1,0 +1,4 @@
+{"cases":[
+ {"id":"d1","req":{"req_id":"R1","item":"t","attr":"w","op":">=","val":560,"unit":"mm","req_page":12},"evidence":{"source":"catalogue","page":14,"text":"","value":550,"unit":"mm","tol":5},"expected":"Not Met","planted":true},
+ {"id":"d2","req":{"req_id":"R1","item":"t","attr":"w","op":">=","val":560,"unit":"mm","req_page":12},"evidence":{"source":"catalogue","page":14,"text":"","value":600,"unit":"mm","tol":5},"expected":"Preliminarily Met"},
+ {"id":"d3","req":{"req_id":"R1","item":"t","attr":"w","op":">=","val":560,"unit":"mm","req_page":12},"evidence":null,"expected":"Needs Clarification","planted":true}]}
