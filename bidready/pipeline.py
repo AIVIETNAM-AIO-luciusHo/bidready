@@ -6,7 +6,7 @@ from .rules import RULESET_VERSION, check_row
 from .schema import Evidence, Requirement
 
 
-def run_level1(reqs: list[Requirement], evidence: dict[str, list[Evidence]]) -> dict:
+def rows_level1(reqs: list[Requirement], evidence: dict[str, list[Evidence]]) -> list:
     """evidence maps req_id -> candidate passages. Rule: if candidates disagree, the strictest wins and
     the row is marked for clarification when conclusions differ (never silently pick the best-looking one)."""
     rows = []
@@ -22,5 +22,10 @@ def run_level1(reqs: list[Requirement], evidence: dict[str, list[Evidence]]) -> 
         else:
             row = results[0]
         rows.append(row)
+    return rows
+
+
+def run_level1(reqs: list[Requirement], evidence: dict[str, list[Evidence]]) -> dict:
+    rows = rows_level1(reqs, evidence)
     return {"ruleset": RULESET_VERSION, "package_label": package_label(rows).value,
             "rows": [{**asdict(x), "label": x.label.value} for x in rows]}
