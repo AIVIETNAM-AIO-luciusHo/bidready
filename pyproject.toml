@@ -6,7 +6,8 @@ requires-python = ">=3.10"
 dependencies = ["pdfplumber"]
 
 [project.optional-dependencies]
-dev = ["pytest", "reportlab"]
+dev = ["pytest", "reportlab", "streamlit"]
+ui = ["streamlit"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

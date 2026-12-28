@@ -20,10 +20,12 @@ Khung engine bậc 1 (phần mã thuần, chưa nối mô hình ngôn ngữ th�
 ## Chạy thử
 
 ```bash
-pip install pdfplumber pytest reportlab
+pip install pdfplumber pytest reportlab streamlit
 pytest -q
 ```
 
 Không có khóa API hay dữ liệu thật trong repo; đặt khóa qua biến môi trường, không commit.
 
 Chạy ví dụ bàn mổ: `python -m bidready run examples/operating_table.json --md`
+
+Giao diện tối thiểu: `pip install streamlit && streamlit run ui/app.py`
